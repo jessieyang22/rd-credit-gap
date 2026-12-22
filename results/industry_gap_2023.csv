@@ -1,0 +1,31 @@
+industry,naics,firms,filed_pct,nonfilers,rd_k,nonfiler_rd_k,unclaimed_low_k,unclaimed_mid_k,any_flag
+Computer systems design and related services,5415,6529.0,11.3,5791.2,1556103.0,1380263.4,48317.7,80529.6,False
+"Research and development in the physical, engineering, and life sciences (except nanotechnology and biotechnology)",541715,2185.0,23.8,1665.0,1155371.0,880392.7,30819.2,51365.3,False
+Research and development in biotechnology (except nanobiotechnology),541714,1246.0,25.4,929.5,883444.0,659049.2,23070.8,38451.3,False
+"Architectural, engineering, and related services",5413,2373.0,13.2,2059.8,595681.0,517051.1,18100.0,30166.6,False
+Software publishers,5112,2199.0,43.4,1244.6,747100.0,422858.6,14802.7,24671.1,False
+Wholesale trade,42,1077.0,14.8,917.6,174079.0,148315.3,5192.0,8653.3,True
+"Information, excluding software publishers",51 less 5112,623.0,11.9,548.9,165755.0,146030.2,5112.0,8519.9,False
+"Navigational, measuring, electromedical, and control instruments",3345,521.0,10.4,466.8,127231.0,113999.0,3990.7,6651.1,False
+"Chemicals, excluding pharmaceuticals",other 325,242.0,39.3,146.9,128821.0,78194.3,2737.3,4562.1,True
+Research and development in nanotechnology,541713,224.0,21.0,177.0,96618.0,76328.2,2672.0,4453.3,False
+Semiconductor and other electronic components,3344,232.0,24.6,174.9,58730.0,44282.4,1550.2,2583.6,True
+Miscellaneous manufacturing,339,223.0,9.9,200.9,45755.0,41225.3,1443.1,2405.2,False
+Pharmaceuticals and medicines,3254,141.0,24.1,107.0,42297.0,32103.4,1123.8,1873.0,True
+Machinery,333,197.0,25.9,146.0,39207.0,29052.4,1017.0,1695.0,True
+Other computer and electronic products,other 334,103.0,18.4,84.0,30125.0,24582.0,860.5,1434.2,True
+Plastics and rubber products,326,94.0,2.1,92.0,20770.0,20333.8,711.8,1186.3,True
+"Electrical equipment, appliances, and components",335,99.0,12.1,87.0,16905.0,14859.5,520.2,867.0,False
+Social sciences and humanities research and development,541720,39.0,10.3,35.0,12326.0,11056.4,387.0,645.1,True
+Wood products,321,56.0,0.0,56.0,10390.0,10390.0,363.7,606.2,True
+Other transportation equipment,other 336,23.0,17.4,19.0,8706.0,7191.2,251.7,419.6,True
+Fabricated metal products,332,29.0,0.0,29.0,6362.0,6362.0,222.7,371.2,True
+"Textile, apparel, and leather products",313–16,40.0,5.0,38.0,5748.0,5460.6,191.2,318.6,True
+Aerospace products and parts,3364,19.0,10.5,17.0,5483.0,4907.3,171.8,286.3,False
+Nonmetallic mineral products,327,24.0,0.0,24.0,4070.0,4070.0,142.5,237.5,False
+"Food, beverage, and tobacco products",311–12,30.0,40.0,18.0,5438.0,3262.8,114.2,190.4,True
+Primary metals,331,9.0,33.3,6.0,855.0,570.3,20.0,33.3,True
+Furniture and related products,337,3.0,0.0,3.0,293.0,293.0,10.3,17.1,False
+Printing and related support activities,323,1.0,0.0,1.0,91.0,91.0,3.2,5.3,True
+Petroleum and coal products,324,0.0,0.0,0.0,0.0,0.0,0.0,0.0,False
+Paper,322,0.0,0.0,0.0,0.0,0.0,0.0,0.0,False

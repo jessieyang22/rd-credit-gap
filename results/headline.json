@@ -1,0 +1,73 @@
+{
+  "year": 2023,
+  "rd_active_micro_firms": 18579,
+  "filed_pct": 18.8,
+  "nonfilers": 15086,
+  "filed_pct_2022": 22.4,
+  "rd_active_micro_firms_2022": 14353,
+  "nonfilers_2022": 11138,
+  "filers": 3493,
+  "filers_2022": 3215,
+  "new_rd_firms": 4226,
+  "new_filers": 278,
+  "new_firms_not_filing_pct": 93.4,
+  "computer_systems_design_filed_pct_2022": 17.0,
+  "software_publishers_filed_pct": 43.4,
+  "computer_systems_design_filed_pct": 11.3,
+  "computer_systems_design_firms": 6529,
+  "computer_systems_design_nonfilers": 5791,
+  "computer_systems_design_share_of_nonfilers_pct": 38.4,
+  "information_filed_pct": 36.4,
+  "rd_services_filed_pct": 24.0,
+  "qre_share_pct": 58.3,
+  "nonfiler_rd_musd": 4682.6,
+  "unclaimed_low_musd": 163.9,
+  "unclaimed_mid_musd": 273.2,
+  "leaf_firms_sum": 18581,
+  "leaf_rd_sum_k": 5943754,
+  "total_rd_k": 5943753,
+  "rate_low_pct": 6.0,
+  "rate_mid_pct": 10.0,
+  "top_clean_industries": [
+    {
+      "industry": "Computer systems design and related services",
+      "naics": "5415",
+      "firms": 6529,
+      "filed_pct": 11.3,
+      "nonfilers": 5791,
+      "unclaimed_low_musd": 48.3
+    },
+    {
+      "industry": "Research and development in the physical, engineering, and life sciences (except nanotechnology and biotechnology)",
+      "naics": "541715",
+      "firms": 2185,
+      "filed_pct": 23.8,
+      "nonfilers": 1665,
+      "unclaimed_low_musd": 30.8
+    },
+    {
+      "industry": "Research and development in biotechnology (except nanobiotechnology)",
+      "naics": "541714",
+      "firms": 1246,
+      "filed_pct": 25.4,
+      "nonfilers": 930,
+      "unclaimed_low_musd": 23.1
+    },
+    {
+      "industry": "Architectural, engineering, and related services",
+      "naics": "5413",
+      "firms": 2373,
+      "filed_pct": 13.2,
+      "nonfilers": 2060,
+      "unclaimed_low_musd": 18.1
+    },
+    {
+      "industry": "Software publishers",
+      "naics": "5112",
+      "firms": 2199,
+      "filed_pct": 43.4,
+      "nonfilers": 1245,
+      "unclaimed_low_musd": 14.8
+    }
+  ]
+}

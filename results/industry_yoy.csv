@@ -1,0 +1,31 @@
+industry,naics,firms,filed_pct,any_flag,firms_2022,filed_pct_2022,flag_2022
+"Food, beverage, and tobacco products",311–12,30.0,40.0,True,41.0,26.8,True
+"Textile, apparel, and leather products",313–16,40.0,5.0,True,13.0,0.0,True
+Wood products,321,56.0,0.0,True,0.0,0.0,False
+Paper,322,0.0,0.0,False,3.0,0.0,True
+Printing and related support activities,323,1.0,0.0,True,0.0,0.0,False
+Petroleum and coal products,324,0.0,0.0,False,1.0,0.0,True
+Pharmaceuticals and medicines,3254,141.0,24.1,True,168.0,29.8,False
+"Chemicals, excluding pharmaceuticals",other 325,242.0,39.3,True,107.0,17.8,False
+Plastics and rubber products,326,94.0,2.1,True,73.0,39.7,True
+Nonmetallic mineral products,327,24.0,0.0,False,13.0,23.1,False
+Primary metals,331,9.0,33.3,True,8.0,12.5,False
+Fabricated metal products,332,29.0,0.0,True,99.0,18.2,True
+Machinery,333,197.0,25.9,True,115.0,10.4,True
+Semiconductor and other electronic components,3344,232.0,24.6,True,134.0,23.9,True
+"Navigational, measuring, electromedical, and control instruments",3345,521.0,10.4,False,409.0,22.7,False
+Other computer and electronic products,other 334,103.0,18.4,True,82.0,15.9,False
+"Electrical equipment, appliances, and components",335,99.0,12.1,False,90.0,27.8,True
+Aerospace products and parts,3364,19.0,10.5,False,40.0,47.5,True
+Other transportation equipment,other 336,23.0,17.4,True,28.0,25.0,True
+Furniture and related products,337,3.0,0.0,False,3.0,0.0,False
+Miscellaneous manufacturing,339,223.0,9.9,False,249.0,17.7,False
+Wholesale trade,42,1077.0,14.8,True,725.0,22.2,False
+Software publishers,5112,2199.0,43.4,False,1525.0,39.4,False
+"Information, excluding software publishers",51 less 5112,623.0,11.9,False,609.0,16.4,False
+"Architectural, engineering, and related services",5413,2373.0,13.2,False,1192.0,21.5,False
+Computer systems design and related services,5415,6529.0,11.3,False,5194.0,17.0,False
+Research and development in nanotechnology,541713,224.0,21.0,False,308.0,25.6,False
+Research and development in biotechnology (except nanobiotechnology),541714,1246.0,25.4,False,1155.0,30.4,False
+"Research and development in the physical, engineering, and life sciences (except nanotechnology and biotechnology)",541715,2185.0,23.8,False,1892.0,21.2,False
+Social sciences and humanities research and development,541720,39.0,10.3,True,78.0,6.4,True
